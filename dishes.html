@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>味至 Kitchen · 菜单</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== 顶部导航（三页共用） ===== -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">味至 Kitchen</div>
+      <nav>
+        <a href="index.html">首页</a>
+        <a href="dishes.html" class="active">菜单</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <h1>菜单</h1>
+    <p class="text">全部菜品现点现做，价格为单份，堂食与打包同价。</p>
+
+    <!-- ===== 菜品表格：用 table 排版，第一列放缩略图 ===== -->
+    <table>
+      <caption>味至 Kitchen 菜品价目表（2026 年 12 月）</caption>
+      <thead>
+        <tr>
+          <th>图片</th>
+          <th>菜品</th>
+          <th>地区</th>
+          <th>口味</th>
+          <th>价格</th>
+          <th>推荐</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><img src="images/noodle.jpg" alt="招牌牛肉拉面" class="thumb"></td>
+          <td>招牌牛肉拉面</td>
+          <td>中式</td>
+          <td>咸鲜 · 微辣</td>
+          <td class="price">¥28</td>
+          <td>★★★★★</td>
+        </tr>
+        <tr>
+          <td><img src="images/salmon.jpg" alt="三文鱼刺身拼盘" class="thumb"></td>
+          <td>三文鱼刺身拼盘</td>
+          <td>日式</td>
+          <td>鲜甜 · 清爽</td>
+          <td class="price">¥68</td>
+          <td>★★★★★</td>
+        </tr>
+        <tr>
+          <td><img src="images/chicken.jpg" alt="秘制烤鸡腿" class="thumb"></td>
+          <td>秘制烤鸡腿</td>
+          <td>西式</td>
+          <td>焦香 · 咸甜</td>
+          <td class="price">¥32</td>
+          <td>★★★★☆</td>
+        </tr>
+        <tr>
+          <td><img src="images/salad.jpg" alt="凯撒鸡胸沙拉" class="thumb"></td>
+          <td>凯撒鸡胸沙拉</td>
+          <td>西式</td>
+          <td>清爽 · 低卡</td>
+          <td class="price">¥26</td>
+          <td>★★★★☆</td>
+        </tr>
+        <tr>
+          <td><img src="images/tiramisu.jpg" alt="提拉米苏" class="thumb"></td>
+          <td>提拉米苏</td>
+          <td>意式</td>
+          <td>香甜 · 咖啡味</td>
+          <td class="price">¥22</td>
+          <td>★★★★★</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- ===== 图片 + 文字说明 ===== -->
+    <h2>本周推荐</h2>
+    <div class="feature-row">
+      <img src="images/chicken.jpg" alt="秘制烤鸡腿">
+      <div>
+        <h3>秘制烤鸡腿 <span class="price">¥32</span></h3>
+        <p class="text">
+          先用自家调的酱汁腌八小时，再高温烤到外皮起脆，出锅前刷一层蜂蜜酱。
+          配一杯冰镇酸梅汤刚好，适合两个人分着吃。
+        </p>
+        <p class="text">供应时间：11:00 - 21:00，每天限量 60 份。</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    © 2026 味至 Kitchen 美食餐厅 · 成都市美食街 88 号 · 028-8888-8888
+  </footer>
+
+</body>
+</html>

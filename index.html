@@ -1,70 +1,96 @@
-<!-- Declares the document as HTML5 -->
 <!DOCTYPE html>
-<!-- Starts the HTML document and sets the page language to English -->
-<html lang="en">
-<!-- Opens the document head section -->
+<html lang="zh-CN">
 <head>
-    <!-- Defines UTF-8 character encoding -->
-    <meta charset="UTF-8">
-    <!-- Configures the viewport for responsive mobile display -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Sets the text displayed in the browser tab -->
-    <title>Home - Cute Gallery</title>
-    <!-- Provides a short description for search engines and previews -->
-    <meta name="description" content="Simple gallery website with cute animals and game screenshot">
-    <!-- Links the page to its external stylesheet -->
-    <link rel="stylesheet" href="style.css">
-<!-- Closes the document head section -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>味至 Kitchen · 首页</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<!-- Opens the visible page content section -->
 <body>
-    <!-- Displays the main gallery heading -->
-    <h1>Welcome to Our Gallery</h1>
-    <!-- Displays a pigeon image with alternative text and a width of 50 pixels -->
-    <img src="pigeon.jpg" alt="A cute pigeon"width="50">
 
-    <!-- Opens the site navigation section -->
-    <nav>
-        <!-- Creates a link to the home page -->
-        <a href=" ">Home</a > |
-        <!-- Creates a link to the cat page -->
-        <a href="page2.html">Cat</a > |
-        <!-- Creates a link to the game page -->
-        <a href="page3.html">Game</a >
-    <!-- Closes the navigation section -->
-    </nav>
+  <!-- ===== 顶部导航（三页共用） ===== -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">味至 Kitchen</div>
+      <nav>
+        <a href="index.html" class="active">首页</a>
+        <a href="dishes.html">菜单</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Displays the content list heading -->
-    <h3>Content list</h3>
-    <!-- Opens an unordered list -->
-    <ul>
-        <!-- Lists the pigeon item -->
-        <li>Pigeon</li>
-        <!-- Lists the cat item -->
-        <li>Cat</li>
-        <!-- Lists the game screenshot item -->
-        <li>Game screenshot</li>
-    <!-- Closes the unordered list -->
-    </ul>
+  <!-- ===== 首页大图 ===== -->
+  <section class="hero">
+    <img src="images/hero.jpg" alt="味至 Kitchen 招牌菜品合集">
+    <div class="hero-text">
+      <h1>一口热乎，遇见好味道</h1>
+      <p>手擀面 · 当日鲜鱼 · 慢炖汤底</p>
+      <a href="dishes.html" class="btn">看看菜单</a>
+    </div>
+  </section>
 
-    <!-- Displays the information table heading -->
-    <h3>Information Table</h3>
-    <!-- Opens a bordered table -->
-    <table border="1">
-        <!-- Displays the table header row -->
-        <tr><th>Item</th><th>Type</th></tr>
-        <!-- Displays the pigeon table row -->
-        <tr><td>Pigeon</td><td>Animal</td></tr>
-        <!-- Displays the cat table row -->
-        <tr><td>Cat</td><td>Animal</td></tr>
-        <!-- Displays the game table row -->
-        <tr><td>Game</td><td>Screenshot</td></tr>
-    <!-- Closes the table -->
-    </table>
+  <!-- ===== 主体内容 ===== -->
+  <main>
 
-    <!-- Displays a button for viewing more content -->
-    <button>View more</button>
-<!-- Closes the visible page content section -->
+    <h2>关于味至</h2>
+    <p class="text">
+      味至开在成都美食街，只做一件事：把食材本来的味道做好。汤底每天清晨现熬，
+      鱼生当日到货，面条和面点全部手工现做。不追求花哨，只希望客人吃完觉得踏实。
+    </p>
+
+    <h2>招牌推荐</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="images/noodle.jpg" alt="招牌牛肉拉面">
+        <div class="card-body">
+          <h3>招牌牛肉拉面 <span class="price">¥28</span></h3>
+          <p>牛骨慢炖六小时，手擀面筋道，牛肉软烂入味。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/salmon.jpg" alt="三文鱼刺身拼盘">
+        <div class="card-body">
+          <h3>三文鱼刺身拼盘 <span class="price">¥68</span></h3>
+          <p>当日新鲜三文鱼，厚切入口，配现磨芥末。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/tiramisu.jpg" alt="提拉米苏">
+        <div class="card-body">
+          <h3>提拉米苏 <span class="price">¥22</span></h3>
+          <p>咖啡与可可层次交融，绵密香甜，餐后首选。</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 三个小卖点 -->
+    <div class="features">
+      <div class="feature">
+        <h3>每日现熬</h3>
+        <p>汤底清晨五点开火，当天用完不隔夜。</p>
+      </div>
+      <div class="feature">
+        <h3>当日鲜货</h3>
+        <p>鱼生、时蔬当天采购，卖完即止。</p>
+      </div>
+      <div class="feature">
+        <h3>人均 40 元</h3>
+        <p>两个人点三样，吃得饱也吃得好。</p>
+      </div>
+    </div>
+
+    <p class="center-link"><a href="dishes.html" class="btn">查看完整菜单 →</a></p>
+
+  </main>
+
+  <footer>
+    © 2026 味至 Kitchen 美食餐厅 · 成都市美食街 88 号 · 028-8888-8888
+  </footer>
+
 </body>
-<!-- Closes the HTML document -->
 </html>
